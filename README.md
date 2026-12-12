@@ -178,7 +178,23 @@ A rotina foi testada com a chegada de um mês novo: com a esteira entregando at�
 
 ## Minhas Leituras e Comentários
 
-_Em construção: aqui entram as minhas leituras sobre o resultado do teste._
+O challenger aprovou 15,76 p.p. a mais que o champion (63,50% contra 47,74%), mas o Over 30 MOB 3 subiu de 3,48% para 4,80%. Olhando por faixa, a piora não é igual em todas: quase toda ela vem da faixa 4, que o champion não aprova e que no challenger ficou com 9,70% de Over 30, acima do teto de 6%. No cenário sem a faixa 4, o Over 30 cai de 4,80% para 3,75%. Ou seja, dos 1,32 p.p. de piora, cerca de 1,05 p.p. vem da faixa 4 e só 0,27 p.p. das faixas 1 a 3.
+Nas faixas 1 a 3 o ganho vem de duas mudanças: renda mínima menor (na faixa 3 a aprovação subiu de 65,06% para 73,48%) e limite maior (o ticket médio da faixa 3 foi de R$ 56.023 para R$ 71.544). No cenário recomendado, o volume aprovado por mês sobe de R$ 208,66 mi para R$ 267,17 mi, com Over 30 de 3,75% contra 3,48% do champion.
+
+O que eu faria: adotar a regra do challenger nas faixas 1, 2 e 3 e manter o champion nas faixas 4 e 5. A faixa 4 não fecha nem com renda mínima de R$ 40 mil, limite de 0,5x a renda e mesa de crédito, e a mesa ainda aumenta o prazo de decisão para 2,51 dias.
+
+**Pontos de atenção**
+
+A faixa 2 piorou 0,92 p.p. (de 2,50% para 3,42%). Ficou dentro da tolerância de 1 p.p., mas a diferença é estatisticamente significativa (p-valor 0,042). Eu adotaria a mudança com acompanhamento safra a safra, e voltaria para a regra do champion se a piora passasse da tolerância.
+Na faixa 1 o challenger atrasou menos (0,90% contra 2,07%), mas a diferença não é significativa (p-valor 0,152) e a amostra tem só 334 contratos maduros. Não leio isso como melhora; leio como "não piorou".
+
+**O desvio de maio**
+
+A auditoria mostrou que, entre 11/05 e 24/05, a esteira aprovou 224 propostas do challenger abaixo da renda mínima (R$ 2,97 mi). Esses contratos tiveram Over 30 MOB 3 de 9,38%. Não dá para atribuir tudo à renda, porque 141 deles eram da faixa 4, mas o episódio mostra por que a aderência precisa ser conferida antes de medir o teste: sem essa checagem, o resultado do challenger estaria misturado com uma regra que ninguém aprovou.
+
+**Ressalvas**
+
+O MOB 3 é cedo para contratos de 12 a 24 meses. Antes de levar a recomendação adiante, eu acompanharia as mesmas safras no MOB 6. A base também não tem receita nem perda, então volume maior não significa resultado maior: limite maior é mais exposição.
 
 ## Limitações
 
