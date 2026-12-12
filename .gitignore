@@ -1,0 +1,4 @@
+# dados gerados pelos scripts (não vão para o GitHub)
+dados/
+__pycache__/
+*.db
